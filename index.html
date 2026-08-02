@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد وملك ❤️</title>
+    <!-- ربط ملف الـ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>أحمد & ملك ❤️</h1>
+        <p class="subtitle">دخلي تاريخ وساعة ما اتعرفنا على بعض يا ملك عشان تكتشفي السر..</p>
+
+        <div class="inputs-grid">
+            <div class="input-group">
+                <label>اليوم</label>
+                <input type="number" id="day">
+            </div>
+            <div class="input-group">
+                <label>الشهر</label>
+                <input type="number" id="month">
+            </div>
+            <div class="input-group">
+                <label>السنة</label>
+                <input type="number" id="year">
+            </div>
+            <div class="input-group">
+                <label>الساعة</label>
+                <input type="number" id="hour">
+            </div>
+            <div class="input-group" style="grid-column: span 2;">
+                <label>الدقيقة</label>
+                <input type="number" id="minute">
+            </div>
+        </div>
+
+        <button class="btn-check" onclick="verifyDate()">تأكيد التاريخ ✨</button>
+        <p class="error-msg" id="error">التاريخ أو الوقت مش صح يا ملوكة.. افتكري كويس! 😉</p>
+
+        <div id="secret-btn-container">
+            <button class="btn-love" onclick="showPoem()">دوسي هنا يا أجمل ملك 🌸</button>
+        </div>
+
+        <div id="poem-box">
+            <p>
+                يا مَلكاً تَرَبَّعَتْ في قَلْبي ومَلَكَتْ كُلَّ وِجْداني،<br>
+                يا أَرَقَّ مَنْ رَأَتْ عَيْنايَ وأَحْنَى مَنْ سَكَنَتْ زَماني.
+            </p>
+            <p>
+                جمالُكِ لَيْسَ جَمالَ وَجْهٍ فَحَسْبُ،<br>
+                بَلْ رِقَّةُ رُوحٍ، وحَنّانُ قَلْبٍ، ونُورٌ يُضيءُ دَرْبي.
+            </p>
+            <p>
+                منذ ذلك اليوم (٢٩ / ٧ / ٢٠٢٦) والتاريخُ يُشِعُّ حُبّاً،<br>
+                أنتِ لستِ فقط حبيبتي يا ملك.. أنتِ نعمتي التي أشكرُ الله عليها كل يوم.<br>
+                <strong>بحبك يا أرق وأحن ملك في الدنيا.. من أحمد ❤️</strong>
+            </p>
+        </div>
+    </div>
+
+    <!-- ربط ملف الـ JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
